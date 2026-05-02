@@ -1,0 +1,42 @@
+{
+  "test1_performance": {
+    "correlation": 0.7372499359763726,
+    "mse": 3.718961965918385,
+    "mae": 1.5167730285764536,
+    "r2": 0.525718118103168,
+    "n_samples": 76
+  },
+  "test2_performance": {
+    "correlation": 0.7443776294403732,
+    "mse": 2.60253173204495,
+    "mae": 1.2272975171795546,
+    "r2": 0.5338337888212344,
+    "n_samples": 81
+  },
+  "combined_performance": {
+    "correlation": 0.7364621121676114,
+    "mse": 3.1429692974868675,
+    "mae": 1.3674257902124485,
+    "r2": 0.5345591380029766,
+    "n_samples": 157
+  },
+  "dataset_info": {
+    "test1_total_samples": 76,
+    "test1_successful_predictions": 76,
+    "test1_success_rate": 1.0,
+    "test2_total_samples": 81,
+    "test2_successful_predictions": 81,
+    "test2_success_rate": 1.0,
+    "combined_total_samples": 157,
+    "combined_successful_predictions": 157,
+    "combined_success_rate": 1.0
+  },
+  "model_info": {
+    "epoch": 10,
+    "best_val_correlation": "Unknown",
+    "architecture": "1232D\u2192512\u2192256\u21921",
+    "topology_dim": "720D",
+    "esm2_dim": "512D",
+    "has_esm2": true
+  }
+}

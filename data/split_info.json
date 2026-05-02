@@ -1,0 +1,15 @@
+{
+  "total_samples": 2171,
+  "train_samples": 1736,
+  "val_samples": 217,
+  "test_samples": 218,
+  "train_ratio": 0.7996315062183326,
+  "val_ratio": 0.09995393827729157,
+  "test_ratio": 0.10041455550437586,
+  "split_strategy": "stratified_3d",
+  "stratification_features": [
+    "dG_bins",
+    "subgroup",
+    "chain_count_bins"
+  ]
+}

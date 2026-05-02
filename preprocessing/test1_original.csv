@@ -1,0 +1,80 @@
+Unnamed: 0,pdb,source,ligand,receptor,mutstr,dG,Subgroup,pdb_path
+0,1WEJ,SAbDab,"H, L",F,,-12.478883612347191,Antibody-Antigen,../PDB/SAbDab/1wej.pdb
+1,1PPE,Affinity Benchmark v5.5,E,I,,-15.71917824331304,,../PDB/Affinity Benchmark v5.5/1PPE.pdb
+2,1PVH,Affinity Benchmark v5.5,A,B,,-9.68139958228057,,../PDB/Affinity Benchmark v5.5/1PVH.pdb
+3,3SGB,SKEMPI v2.0,E,I,,-14.66094736806141,,../PDB/SKEMPI v2.0/3SGB.pdb
+4,1KTZ,SKEMPI v2.0,A,B,,-9.735648747730949,,../PDB/SKEMPI v2.0/1KTZ.pdb
+5,2PCC,SKEMPI v2.0,A,B,,-8.102224396539402,,../PDB/SKEMPI v2.0/2PCC.pdb
+6,2MTA,Affinity Benchmark v5.5,"H, L",A,,-7.293932999121939,,../PDB/Affinity Benchmark v5.5/2MTA.pdb
+7,1FSK,SAbDab,"B, C",A,,-13.12303787076564,Antibody-Antigen,../PDB/SAbDab/1fsk.pdb
+8,1R0R,SKEMPI v2.0,E,I,,-14.36697627124838,,../PDB/SKEMPI v2.0/1R0R.pdb
+9,2PCB,SKEMPI v2.0,A,B,,-6.820855530459986,,../PDB/SKEMPI v2.0/2PCB.pdb
+10,1P2C,SAbDab,"A, B",C,,-13.65368019494731,Antibody-Antigen,../PDB/SAbDab/1p2c.pdb
+11,1JTG,Affinity Benchmark v5.5,B,A,,-12.82039821661637,,../PDB/Affinity Benchmark v5.5/1JTG.pdb
+12,1BJ1,SKEMPI v2.0,"H, L","V, W",,-11.55251177270186,,../PDB/SKEMPI v2.0/1BJ1.pdb
+13,1JPS,SAbDab,"H, L",T,,-13.64171106091997,Antibody-Antigen,../PDB/SAbDab/1jps.pdb
+14,1Z0K,Affinity Benchmark v5.5,A,B,,-6.975701603453142,,../PDB/Affinity Benchmark v5.5/1Z0K.pdb
+15,2TGP,Affinity Benchmark v5.5,Z,I,,-7.666353446397649,,../PDB/Affinity Benchmark v5.5/2TGP.pdb
+16,1MLC,SKEMPI v2.0,"A, B",E,,-9.603867540874033,,../PDB/SKEMPI v2.0/1MLC.pdb
+17,2GOX,SKEMPI v2.0,A,B,,-12.07819631076574,,../PDB/SKEMPI v2.0/2GOX.pdb
+18,1J2J,Affinity Benchmark v5.5,A,B,,-8.12855993145557,,../PDB/Affinity Benchmark v5.5/1J2J.pdb
+19,2AJF,SKEMPI v2.0,A,E,,-10.62755451960448,,../PDB/SKEMPI v2.0/2AJF.pdb
+20,1ZHI,Affinity Benchmark v5.5,A,B,,-9.13854132049218,,../PDB/Affinity Benchmark v5.5/1ZHI.pdb
+21,1E96,SKEMPI v2.0,A,B,,-7.595619825687138,,../PDB/SKEMPI v2.0/1E96.pdb
+22,1KXQ,SAbDab,H,A,,-11.53533804897735,Antibody-Antigen,../PDB/SAbDab/1kxq.pdb
+23,1AVZ,Affinity Benchmark v5.5,B,C,,-6.542400947944773,,../PDB/Affinity Benchmark v5.5/1AVZ.pdb
+24,1QA9,Affinity Benchmark v5.5,A,B,,-6.883276576970136,,../PDB/Affinity Benchmark v5.5/1QA9.pdb
+25,1CBW,Affinity Benchmark v5.5,"A, B, C",D,,-10.85690214363956,,../PDB/Affinity Benchmark v5.5/1CBW.pdb
+26,1BUH,Affinity Benchmark v5.5,A,B,,-9.704043815637135,,../PDB/Affinity Benchmark v5.5/1BUH.pdb
+27,1DQJ,SKEMPI v2.0,"A, B",C,,-11.67178687442602,,../PDB/SKEMPI v2.0/1DQJ.pdb
+28,1EWY,Affinity Benchmark v5.5,A,C,,-7.426134838758529,,../PDB/Affinity Benchmark v5.5/1EWY.pdb
+29,2VIR,SKEMPI v2.0,"A, B",C,,-12.27753995482797,,../PDB/SKEMPI v2.0/2VIR.pdb
+30,2VIS,SKEMPI v2.0,"A, B",C,,-7.363713792248378,,../PDB/SKEMPI v2.0/2VIS.pdb
+31,2A9K,SKEMPI v2.0,A,B,,-9.85183739679325,,../PDB/SKEMPI v2.0/2A9K.pdb
+32,2OOB,SKEMPI v2.0,A,B,,-5.831702535615031,,../PDB/SKEMPI v2.0/2OOB.pdb
+33,1BVN,Affinity Benchmark v5.5,P,T,,-15.05528176663598,,../PDB/Affinity Benchmark v5.5/1BVN.pdb
+34,1EFN,PDBbind v2020,B,A,,-10.121175174214672,,../PDB/PDBbind v2020/1efn.ent.pdb
+35,2ABZ,SKEMPI v2.0,B,E,,-11.66753988861394,,../PDB/SKEMPI v2.0/2ABZ.pdb
+36,1GCQ,Affinity Benchmark v5.5,B,C,,-6.506483770485678,,../PDB/Affinity Benchmark v5.5/1GCQ.pdb
+37,1HE8,SKEMPI v2.0,A,B,,-8.029588407603734,,../PDB/SKEMPI v2.0/1HE8.pdb
+38,1KAC,SKEMPI v2.0,A,B,,-10.671811522648056,,../PDB/SKEMPI v2.0/1KAC.pdb
+39,1GLA,Affinity Benchmark v5.5,G,F,,-6.764388825363572,,../PDB/Affinity Benchmark v5.5/1GLA.pdb
+40,1S1Q,SKEMPI v2.0,A,B,,-4.361563703594841,,../PDB/SKEMPI v2.0/1S1Q.pdb
+41,1VFB,SKEMPI v2.0,"A, B",C,,-10.50271242658417,,../PDB/SKEMPI v2.0/1VFB.pdb
+42,2FJU,Affinity Benchmark v5.5,B,A,,-7.196990422402932,,../PDB/Affinity Benchmark v5.5/2FJU.pdb
+43,1E6J,SAbDab,"H, L",P,,-10.28257886048743,Antibody-Antigen,../PDB/SAbDab/1e6j.pdb
+44,1US7,Affinity Benchmark v5.5,A,B,,-7.944808028912862,,../PDB/Affinity Benchmark v5.5/1US7.pdb
+45,1ACB,SKEMPI v2.0,E,I,,-13.229395085914334,,../PDB/SKEMPI v2.0/1ACB.pdb
+46,3BZD,Affinity Benchmark v5.5,A,B,,-9.57338281427804,TCR-pMHC,../PDB/Affinity Benchmark v5.5/3BZD.pdb
+47,1A2K,Affinity Benchmark v5.5,C,"A, B",,-9.308979135004858,,../PDB/Affinity Benchmark v5.5/1A2K.pdb
+48,1AKJ,Affinity Benchmark v5.5,"A, B","D, E",,-5.301246195419742,TCR-pMHC,../PDB/Affinity Benchmark v5.5/1AKJ.pdb
+49,2HQS,Affinity Benchmark v5.5,A,H,,-10.3249148654552,,../PDB/Affinity Benchmark v5.5/2HQS.pdb
+50,1K5D,Affinity Benchmark v5.5,"A, B",C,,-12.99083603112905,,../PDB/Affinity Benchmark v5.5/1K5D.pdb
+51,1EZU,Affinity Benchmark v5.5,C,"A, B",,-13.77391290055656,,../PDB/Affinity Benchmark v5.5/1EZU.pdb
+52,2I25,Affinity Benchmark v5.5,N,L,,-12.27753995482797,,../PDB/Affinity Benchmark v5.5/2I25.pdb
+53,1BVK,SAbDab,"D, E",F,,-10.71402520467374,Antibody-Antigen,../PDB/SAbDab/1bvk.pdb
+54,1JWH,Affinity Benchmark v5.5,"C, D",A,,-10.75793061978773,,../PDB/Affinity Benchmark v5.5/1JWH.pdb
+55,1EMV,SKEMPI v2.0,A,B,,-18.74361361227748,,../PDB/SKEMPI v2.0/1EMV.pdb
+56,1XU1,Affinity Benchmark v5.5,"A, B, D",T,,-11.17777252800916,,../PDB/Affinity Benchmark v5.5/1XU1.pdb
+57,1AK4,SKEMPI v2.0,A,D,,-6.712838762457455,,../PDB/SKEMPI v2.0/1AK4.pdb
+58,1E6E,Affinity Benchmark v5.5,A,B,,-8.274381956769783,,../PDB/Affinity Benchmark v5.5/1E6E.pdb
+59,1GXD,Affinity Benchmark v5.5,A,C,,-11.30078888157612,,../PDB/Affinity Benchmark v5.5/1GXD.pdb
+60,1I4D,Affinity Benchmark v5.5,D,"A, B",,-7.53415160676106,,../PDB/Affinity Benchmark v5.5/1I4D.pdb
+61,1FFW,SKEMPI v2.0,A,B,,-8.077009868549451,,../PDB/SKEMPI v2.0/1FFW.pdb
+62,4CPA,SKEMPI v2.0,A,I,,-12.03732134718885,,../PDB/SKEMPI v2.0/4CPA.pdb
+63,2WPT,SKEMPI v2.0,A,B,,-10.67315024109686,,../PDB/SKEMPI v2.0/2WPT.pdb
+64,1FC2,SKEMPI v2.0,C,D,,-10.67315024109686,,../PDB/SKEMPI v2.0/1FC2.pdb
+65,1MQ8,SKEMPI v2.0,A,B,,-7.53415160676106,,../PDB/SKEMPI v2.0/1MQ8.pdb
+66,1XQS,Affinity Benchmark v5.5,A,C,,-7.076073723663541,,../PDB/Affinity Benchmark v5.5/1XQS.pdb
+67,1LFD,SKEMPI v2.0,A,B,,-8.102224396539402,,../PDB/SKEMPI v2.0/1LFD.pdb
+68,2AQ3,Affinity Benchmark v5.5,A,B,,-6.712838762457455,TCR-pMHC,../PDB/Affinity Benchmark v5.5/2AQ3.pdb
+69,1B6C,Affinity Benchmark v5.5,A,B,,-8.939197676429945,,../PDB/Affinity Benchmark v5.5/1B6C.pdb
+70,2HRK,SKEMPI v2.0,A,B,,-10.974413217124768,,../PDB/SKEMPI v2.0/2HRK.pdb
+71,2NYZ,Affinity Benchmark v5.5,"A, B",D,,-12.68819637697978,,../PDB/Affinity Benchmark v5.5/2NYZ.pdb
+72,1I2M,Affinity Benchmark v5.5,A,B,,-15.82719501131557,,../PDB/Affinity Benchmark v5.5/1I2M.pdb
+73,3CPH,Affinity Benchmark v5.5,G,A,,-8.841856007756643,,../PDB/Affinity Benchmark v5.5/3CPH.pdb
+74,1KKL,Affinity Benchmark v5.5,"A, B, C",H,,-10.02227521130593,,../PDB/Affinity Benchmark v5.5/1KKL.pdb
+75,1EER,Affinity Benchmark v5.5,A,"B, C",,-15.59492889870011,,../PDB/Affinity Benchmark v5.5/1EER.pdb
+76,1E4K,Affinity Benchmark v5.5,"A, B",C,,-7.870654876577675,,../PDB/Affinity Benchmark v5.5/1E4K.pdb
+77,2C0L,SKEMPI v2.0,A,B,,-9.49814159555117,,../PDB/SKEMPI v2.0/2C0L.pdb
+78,1ATN,Affinity Benchmark v5.5,A,D,,-11.86688353267617,,../PDB/Affinity Benchmark v5.5/1ATN.pdb

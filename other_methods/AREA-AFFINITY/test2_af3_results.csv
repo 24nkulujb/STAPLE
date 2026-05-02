@@ -1,0 +1,82 @@
+Unnamed: 0,pdb,source,ligand,receptor,mutstr,dG,Subgroup,pdb_path,dataset,predicted_dG,status
+150,1PXV,Affinity Benchmark v5.5,A,C,,-12.97140963555083,,../PDB/Affinity Benchmark v5.5/1PXV.pdb,test2,-11.4108802,success
+1660,5LXQ,PDBbind v2020,A,B,,-8.449430315825163,,../PDB/PDBbind v2020/5lxq.ent.pdb,test2,-12.0360324,success
+853,3SDY,SAbDab,"H, L","A, B",,-12.27753995482797,Antibody-Antigen,../PDB/SAbDab/3sdy.pdb,test2,-7.0044679,success
+1889,6ARQ,PDBbind v2020,D,A,,-6.80912342463495,,../PDB/PDBbind v2020/6arq.ent.pdb,test2,-9.3930546,success
+519,2WWX,PDBbind v2020,B,A,,-9.688851906752152,,../PDB/PDBbind v2020/2wwx.ent.pdb,test2,-10.9443490,success
+2051,6ISC,PDBbind v2020,B,A,,-7.666353446397649,,../PDB/PDBbind v2020/6isc.ent.pdb,test2,-9.3631340,success
+358,2KSO,SKEMPI v2.0,A,B,,-7.20827556330013,,../PDB/SKEMPI v2.0/2KSO.pdb,test2,-11.3601465,success
+1604,5JDO,PDBbind v2020,"D, E",A,,-11.62666492503705,,../PDB/PDBbind v2020/5jdo.ent.pdb,test2,-10.7726284,success
+57,1HH6,SAbDab,"A, B",C,,-9.54919774264398,Antibody-Antigen,../PDB/SAbDab/1hh6.pdb,test2,-12.5529805,success
+2030,6H7O,SAbDab,D,B,,-13.44236741685774,Antibody-Antigen,../PDB/SAbDab/6h7o.pdb,test2,-14.1524632,success
+816,3QIW,PDBbind v2020,"C, D","A, B, E",,-4.503169740427793,TCR-pMHC,../PDB/PDBbind v2020/3qiw.ent.pdb,test2,-10.0246102,success
+329,2J8S,PDBbind v2020,"D, E","A, B, C",,-10.30336878252194,,../PDB/PDBbind v2020/2j8s.ent.pdb,test2,-10.1394006,success
+584,3BT1,SKEMPI v2.0,A,U,,-12.3334145039693,,../PDB/SKEMPI v2.0/3BT1.pdb,test2,-13.3753532,success
+1290,4P6I,PDBbind v2020,"C, D, E, F","A, B",,-8.918407754395435,,../PDB/PDBbind v2020/4p6i.ent.pdb,test2,-11.4007984,success
+2009,6GBG,PDBbind v2020,A,D,,-8.703226054602903,,../PDB/PDBbind v2020/6gbg.ent.pdb,test2,-10.2067487,success
+1339,4THN,PDBbind v2020,I,"H, L",,-13.70413210743012,,../PDB/PDBbind v2020/4thn.ent.pdb,test2,-5.7722207,success
+1162,4IYP,PDBbind v2020,C,A,,-8.898322712853057,,../PDB/PDBbind v2020/4iyp.ent.pdb,test2,-11.1500586,success
+644,3FIE,PDBbind v2020,D,B,,-12.27753995482797,,../PDB/PDBbind v2020/3fie.ent.pdb,test2,-10.3379751,success
+1657,5LPU,PDBbind v2020,"C, D","A, B",,-6.96805695566101,,../PDB/PDBbind v2020/5lpu.ent.pdb,test2,-11.7041293,success
+927,3V96,PDBbind v2020,B,A,,-12.22107324973156,,../PDB/PDBbind v2020/3v96.ent.pdb,test2,-11.7494171,success
+1683,5MTM,PDBbind v2020,B,A,,-11.12468162682555,,../PDB/PDBbind v2020/5mtm.ent.pdb,test2,-10.7686436,success
+772,3O6F,PDBbind v2020,"D, E","A, B, C",,-7.175045247515374,TCR-pMHC,../PDB/PDBbind v2020/3o6f.ent.pdb,test2,-10.5949920,success
+1439,5A6W,PDBbind v2020,C,"A, B",,-10.24306742336684,,../PDB/PDBbind v2020/5a6w.ent.pdb,test2,-9.5124041,success
+414,2NY6,SAbDab,"C, D",A,,-10.54890089648393,Antibody-Antigen,../PDB/SAbDab/2ny6.pdb,test2,-7.5998695,success
+1324,4R2G,SAbDab,"P, Q",E,,-10.18834066660987,Antibody-Antigen,../PDB/SAbDab/4r2g.pdb,test2,-8.9967659,success
+1905,6B5O,SAbDab,"H, L",A,,-11.36574719956066,Antibody-Antigen,../PDB/SAbDab/6b5o.pdb,test2,-8.0558615,success
+551,2Z34,PDBbind v2020,"C, D","A, B",,-8.254067327166501,,../PDB/PDBbind v2020/2z34.ent.pdb,test2,-12.6219684,success
+657,3G7Z,PDBbind v2020,"C, D","A, B",,-14.59522574486017,,../PDB/PDBbind v2020/3g7z.ent.pdb,test2,-6.8901498,success
+1756,5TDY,PDBbind v2020,"B, D","A, C",,-10.09205600443237,,../PDB/PDBbind v2020/5tdy.ent.pdb,test2,-8.1002032,success
+1302,4POU,SAbDab,B,A,,-9.281957097133835,Antibody-Antigen,../PDB/SAbDab/4pou.pdb,test2,-12.6536523,success
+1754,5T6P,SAbDab,"A, B",F,,-8.26076177109216,Antibody-Antigen,../PDB/SAbDab/5t6p.pdb,test2,-8.6835194,success
+1621,5JTP,PDBbind v2020,"E, F, G, H","A, B, C, D",,-5.999542686156381,,../PDB/PDBbind v2020/5jtp.ent.pdb,test2,-15.9018744,success
+822,3QUY,PDBbind v2020,A,"C, D",,-9.17835927757326,TCR-pMHC,../PDB/PDBbind v2020/3quy.ent.pdb,test2,-11.3906219,success
+68,1IAR,SKEMPI v2.0,A,B,,-13.35589673178847,,../PDB/SKEMPI v2.0/1IAR.pdb,test2,-9.6507074,success
+1629,5K39,SKEMPI v2.0,A,B,,-10.61310375481458,,../PDB/SKEMPI v2.0/5K39.pdb,test2,-10.2121969,success
+827,3R0L,PDBbind v2020,"A, B, C",D,,-11.38644631739793,,../PDB/PDBbind v2020/3r0l.ent.pdb,test2,-11.8493250,success
+935,3VWK,PDBbind v2020,"A, B","C, D",,-8.295417964782388,,../PDB/PDBbind v2020/3vwk.ent.pdb,test2,-11.1205849,success
+1978,6ERE,PDBbind v2020,D,A,,-9.735648747730949,,../PDB/PDBbind v2020/6ere.ent.pdb,test2,-12.4189709,success
+635,3F1S,SKEMPI v2.0,A,B,,-11.83797770312662,,../PDB/SKEMPI v2.0/3F1S.pdb,test2,-11.2819464,success
+860,3SEK,SKEMPI v2.0,B,C,,-12.12210172587973,,../PDB/SKEMPI v2.0/3SEK.pdb,test2,-8.4281297,success
+1037,4DKD,PDBbind v2020,C,"A, B",,-9.585855948321946,,../PDB/PDBbind v2020/4dkd.ent.pdb,test2,-11.3140777,success
+1237,4MAY,PDBbind v2020,"C, D","A, B",,-5.329241260787244,TCR-pMHC,../PDB/PDBbind v2020/4may.ent.pdb,test2,-11.4430210,success
+1288,4P5T,ATLAS,"A, B, C","D, E",,-7.231511952611788,TCR-pMHC,../PDB/ATLAS/4P5T.pdb,test2,-9.7954963,success
+1467,5CIL,SAbDab,"H, L",P,,-10.07742681711929,Antibody-Antigen,../PDB/SAbDab/5cil.pdb,test2,-10.0974698,success
+335,2JOD,PDBbind v2020,A,B,,-8.806995836793355,,../PDB/PDBbind v2020/2jod.ent.pdb,test2,-8.8651761,success
+1830,5WTT,SAbDab,"A, B",C,,-9.006339480855587,Antibody-Antigen,../PDB/SAbDab/5wtt.pdb,test2,-11.6747693,success
+592,3CH5,PDBbind v2020,B,A,,-5.348667656365458,,../PDB/PDBbind v2020/3ch5.ent.pdb,test2,-7.5253218,success
+89,1KIG,PDBbind v2020,I,"H, L",,-13.29347568527832,,../PDB/PDBbind v2020/1kig.ent.pdb,test2,-9.8412522,success
+881,3TJH,ATLAS,"A, C","D, E",,-7.363713792248378,TCR-pMHC,../PDB/ATLAS/3TJH.pdb,test2,-10.7752073,success
+1344,4U30,PDBbind v2020,X,A,,-9.358378734628866,,../PDB/PDBbind v2020/4u30.ent.pdb,test2,-7.7385033,success
+1882,6A67,SAbDab,"H, L",A,,-12.27517487390767,Antibody-Antigen,../PDB/SAbDab/6a67.pdb,test2,-11.7930263,success
+318,2IBF,PDBbind v2020,"B, D",A,,-11.060570273937,,../PDB/PDBbind v2020/2ibf.ent.pdb,test2,-6.7627413,success
+906,3UIR,PDBbind v2020,C,A,,-12.76934206952356,,../PDB/PDBbind v2020/3uir.ent.pdb,test2,-10.6258729,success
+920,3UZV,PDBbind v2020,B,A,,-12.77755169719758,,../PDB/PDBbind v2020/3uzv.ent.pdb,test2,-11.8862837,success
+1404,4YHZ,SAbDab,"H, L",P,,-10.85690214363956,Antibody-Antigen,../PDB/SAbDab/4yhz.pdb,test2,-12.3990729,success
+724,3L89,Affinity Benchmark v5.5,"A, B, C",M,,-8.930793961290224,,../PDB/Affinity Benchmark v5.5/3L89.pdb,test2,-10.6863996,success
+639,3F7P,PDBbind v2020,C,A,,-5.879309980547127,,../PDB/PDBbind v2020/3f7p.ent.pdb,test2,-8.0937004,success
+1229,4M1D,SAbDab,"H, L",P,,-10.41991018657159,Antibody-Antigen,../PDB/SAbDab/4m1d.pdb,test2,-13.0712234,success
+2038,6IB8,PDBbind v2020,C,"A, B",,-9.585855948321946,,../PDB/PDBbind v2020/6ib8.ent.pdb,test2,-8.7487744,success
+665,3GMW,PDBbind v2020,B,A,,-14.05236748307177,,../PDB/PDBbind v2020/3gmw.ent.pdb,test2,-10.7053759,success
+1980,6EY6,Affinity Benchmark v5.5,I,"A, B",,-11.04557068837257,,../PDB/Affinity Benchmark v5.5/6EY6.pdb,test2,-10.9040255,success
+613,3E2K,PDBbind v2020,C,B,,-13.86154847505666,,../PDB/PDBbind v2020/3e2k.ent.pdb,test2,-6.2955866,success
+17,1C4Z,SKEMPI v2.0,"A, B, C",D,,-7.231511952611788,,../PDB/SKEMPI v2.0/1C4Z.pdb,test2,-7.6643435,success
+762,3NPZ,PDBbind v2020,A,"B, C",,-7.505245777211508,,../PDB/PDBbind v2020/3npz.ent.pdb,test2,-9.7943001,success
+156,1QFW,SAbDab,"H, L",A,,-10.91336884873598,Antibody-Antigen,../PDB/SAbDab/1qfw.pdb,test2,-11.4538524,success
+2071,6JDJ,PDBbind v2020,C,"A, B",,-9.13854132049218,,../PDB/PDBbind v2020/6jdj.ent.pdb,test2,-6.4230532,success
+1622,5JTQ,PDBbind v2020,"E, F","A, B, C, D",,-7.363713792248378,,../PDB/PDBbind v2020/5jtq.ent.pdb,test2,-14.4637935,success
+1042,4DOQ,PDBbind v2020,B,A,,-9.349854098581748,,../PDB/PDBbind v2020/4doq.ent.pdb,test2,-12.1441134,success
+524,2X89,SAbDab,A,D,,-10.03558929933596,Antibody-Antigen,../PDB/SAbDab/2x89.pdb,test2,-9.3956663,success
+1560,5H6R,PDBbind v2020,C,"A, B",,-7.094589355059705,,../PDB/PDBbind v2020/5h6r.ent.pdb,test2,-15.5708944,success
+138,1P1Z,PDBbind v2020,P,A,,-5.588886264004579,,../PDB/PDBbind v2020/1p1z.ent.pdb,test2,-9.8403883,success
+2103,6N6R,PDBbind v2020,"B, D","A, C",,-7.394102606261233,,../PDB/PDBbind v2020/6n6r.ent.pdb,test2,-10.1231513,success
+146,1PJM,PDBbind v2020,A,B,,-9.200962367002328,,../PDB/PDBbind v2020/1pjm.ent.pdb,test2,-11.8932198,success
+483,2VDA,PDBbind v2020,B,A,,-7.53415160676106,,../PDB/PDBbind v2020/2vda.ent.pdb,test2,-7.7749119,success
+175,1T6B,Affinity Benchmark v5.5,X,Y,,-13.32733930094566,,../PDB/Affinity Benchmark v5.5/1T6B.pdb,test2,-13.0352921,success
+1078,4F9P,PDBbind v2020,D,B,,-10.67315024109686,,../PDB/PDBbind v2020/4f9p.ent.pdb,test2,-14.7295587,success
+1623,5JTR,PDBbind v2020,"E, F, G, H","A, B, C, D",,-7.642168374763591,,../PDB/PDBbind v2020/5jtr.ent.pdb,test2,-20.3471442,success
+648,3FN0,SAbDab,"H, L",P,,-5.999542686156381,Antibody-Antigen,../PDB/SAbDab/3fn0.pdb,test2,-10.6717920,success
+1949,6D6T,SAbDab,"I, J",B,,-11.20621568515429,Antibody-Antigen,../PDB/SAbDab/6d6t.pdb,test2,-12.9571789,success
+425,2OJE,PDBbind v2020,D,"A, B, C",,-8.487666290701254,TCR-pMHC,../PDB/PDBbind v2020/2oje.ent.pdb,test2,-7.6462612,success
+1075,4F48,PDBbind v2020,B,A,,-7.495915631884968,,../PDB/PDBbind v2020/4f48.ent.pdb,test2,-10.3860363,success
